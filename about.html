@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - AI Journey</title>
+
+<style>
+:root{
+  --accent:#0b74de;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --text:#0f172a;
+}
+
+*{box-sizing:border-box;}
+
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* ================= HEADER ================= */
+header{
+  background:#0f172a;
+  color:white;
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo{
+  width:55px;
+  height:55px;
+  background:linear-gradient(135deg,var(--accent),#6dd3ff);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-weight:bold;
+  border-radius:10px;
+}
+
+.brand-text h1{
+  margin:0;
+  font-size:18px;
+}
+
+.brand-text p{
+  margin:0;
+  font-size:12px;
+  color:#cbd5e1;
+}
+
+nav{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+}
+
+nav a:hover{
+  color:var(--accent);
+}
+
+.search-box input{
+  padding:7px 10px;
+  border-radius:6px;
+  border:none;
+  outline:none;
+}
+
+/* ================= LAYOUT ================= */
+.container{
+  display:flex;
+  max-width:1100px;
+  margin:30px auto;
+  gap:20px;
+  padding:0 20px;
+}
+
+main{
+  flex:3;
+}
+
+aside{
+  flex:1;
+}
+
+/* CARD */
+.card{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* ================= FOOTER ================= */
+footer{
+  background:#0f172a;
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+}
+
+.footer-links a{
+  color:#cbd5e1;
+  margin:0 10px;
+  text-decoration:none;
+}
+
+.footer-links a:hover{
+  color:var(--accent);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+  <div class="brand">
+    <div class="logo">AI</div>
+
+    <div class="brand-text">
+      <h1>AI Journey</h1>
+      <p>Journey • Latest Tech • Future Resources</p>
+    </div>
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="history.html">History</a>
+    <a href="journey.html">Journey</a>
+    <a href="latest.html">Latest Tech</a>
+    <a href="applications.html">Applications</a>
+    <a href="ethics.html">Ethics</a>
+    <a href="future.html">Future</a>
+  </nav>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search...">
+  </div>
+
+</header>
+
+<!-- MAIN -->
+<div class="container">
+
+<main>
+<div class="card">
+
+<h2>About This Website</h2>
+
+<p>
+AI Journey is an educational platform that explains Artificial Intelligence
+from its origin to its future possibilities in a simple and clear way.
+</p>
+
+<h3>Our Goal</h3>
+<p>
+To help students and beginners understand AI easily.
+</p>
+
+<h3>What You Will Learn</h3>
+<ul>
+<li>History of AI</li>
+<li>AI development journey</li>
+<li>Latest technologies</li>
+<li>Applications</li>
+<li>Future of AI</li>
+</ul>
+
+</div>
+</main>
+
+<!-- SIDEBAR -->
+<aside>
+<div class="card">
+<h3>Quick Info</h3>
+<p>Explore AI topics easily from navigation menu.</p>
+</div>
+</aside>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+<div class="footer-links">
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="faq.html">FAQ</a>
+  <a href="privacy.html">Privacy</a>
+</div>
+
+<p>© 2026 AI Journey</p>
+
+</footer>
+
+<!-- SEARCH SCRIPT -->
+<script>
+document.querySelector(".search-box input").addEventListener("keypress", function(e){
+  if(e.key === "Enter"){
+    const val = this.value.toLowerCase().trim();
+
+    if(val === "home") location.href = "index.html";
+    else if(val === "history") location.href = "history.html";
+    else if(val === "journey") location.href = "journey.html";
+    else if(val === "latest") location.href = "latest.html";
+    else if(val === "applications") location.href = "applications.html";
+    else if(val === "ethics") location.href = "ethics.html";
+    else if(val === "future") location.href = "future.html";
+    else alert("No page found");
+  }
+});
+</script>
+
+</body>
+</html>

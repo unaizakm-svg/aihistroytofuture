@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Latest Technologies in AI — AI Journey</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KVF759RV16"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KVF759RV16');
+  </script>
+
+  <script src="script.js" defer></script>
+
+  <!--style-->
+
+  <style>
+
+:root {
+  --accent: #0b74de;
+  --bg: #f7f9fc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --highlight: #0b74de;
+}
+
+/* Reset */
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+a{
+  text-decoration:none;
+  color:var(--accent);
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  background:rgb(15, 15, 15);
+  box-shadow:0 2px 10px rgba(0,0,0,0.05);
+  gap:20px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo{
+  width:60px;
+  height:60px;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),#6dd3ff);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-weight:700;
+  font-size:22px;
+}
+.brand > div > div:first-child {
+  color: white !important;
+}
+.brand > div > div:last-child {
+  color: #e0f2ff !important;
+}
+.top-nav{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  flex:1;
+  gap:20px;
+}
+
+nav{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  margin-left:auto;
+  flex-wrap:wrap;
+}
+
+nav a{
+   color: white;
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:var(--accent);
+}
+
+/* SEARCH */
+.search-box input{
+  padding:8px 12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  outline:none;
+  width:180px;
+}
+
+/* LAYOUT */
+.container{
+  display:flex;
+  max-width:1300px;
+  margin:0 auto;
+  padding:24px;
+  gap:24px;
+}
+
+main{
+  flex:3;
+}
+
+aside{
+  flex:1;
+  position:sticky;
+  top:24px;
+  align-self:start;
+}
+
+/* CARD */
+.card{
+  background:var(--card);
+  padding:18px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(12,20,40,0.06);
+  margin-bottom:16px;
+}
+
+/* TEXT */
+h1,h2,h3{
+  margin:0 0 8px;
+}
+
+.lead{
+  margin-bottom:12px;
+}
+
+.highlight{
+  color:var(--highlight);
+  font-weight:600;
+}
+
+/* IMAGES */
+img{
+  max-width:100%;
+  border-radius:10px;
+  margin:12px 0;
+}
+
+/* LISTS */
+ul{
+  padding-left:20px;
+}
+
+li::before{
+  content:'➡ ';
+  color:var(--accent);
+}
+
+/* FORM */
+input,
+textarea{
+  width:100%;
+  padding:10px;
+  border:1px solid #e6edf3;
+  border-radius:8px;
+}
+
+/* BUTTON */
+.btn{
+  background:var(--accent);
+  color:white;
+  padding:10px 16px;
+  border-radius:8px;
+  display:inline-block;
+  cursor:pointer;
+  border:none;
+}
+
+/* QUICK TIPS */
+.quick-tips{
+  background:#e6f2ff;
+  padding:12px;
+  border-left:4px solid var(--accent);
+  border-radius:6px;
+  margin:12px 0;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px 15px;
+  margin-top:40px;
+   background: #111827;
+  color: white;
+}
+
+.footer-links{
+  margin-top:12px;
+}
+
+.footer-links a{
+  margin:0 10px;
+  color:#0b74de;
+  font-size:14px;
+}
+
+.footer-links a:hover{
+  text-decoration:underline;
+}
+
+/* COOKIES */
+#cookies-notice{
+  position:fixed;
+  bottom:10px;
+  left:10px;
+  right:10px;
+  background:#fff8e1;
+  padding:16px;
+  border-radius:8px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.2);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  z-index:9999;
+.ai-box{
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.ai-box{
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.ai-box img{
+  width: 250px;
+  height: 300px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+.ai-content{
+  flex: 1;
+}
+
+.ai-content h2{
+  margin: 0 0 10px 0;
+}
+
+.ai-content p{
+  margin: 0;
+  line-height: 1.6;
+}
+/* RESPONSIVE */
+@media(max-width:900px){
+
+  header{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .top-nav{
+    width:100%;
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  nav{
+    margin-left:0;
+  }
+
+  .search-box{
+    width:100%;
+  }
+
+  .search-box input{
+    width:100%;
+  }
+
+  @media(max-width:900px){
+  .container{
+    flex-direction: column;
+  }
+
+  aside{
+    position: static;
+  }
+}
+}
+
+</style>
+
+</head>
+
+<body>
+  <amp-auto-ads type="adsense"
+        data-ad-client="ca-pub-5037194362959780">
+</amp-auto-ads>
+
+<!-- HEADER (SAME AS OTHER PAGES) -->
+<header>
+
+  <div class="brand">
+    <div class="logo">AI</div>
+
+    <div>
+      <div style="font-weight:700;font-size:18px">
+        AI Journey
+      </div>
+
+      <div style="font-size:13px;color:var(--text)">
+        Journey • Latest Tech • Future Resources
+      </div>
+    </div>
+  </div>
+
+  <div class="top-nav">
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="history.html">History</a>
+      <a href="journey.html">Journey</a>
+      <a href="latest.html">Latest Tech</a>
+      <a href="applications.html">Applications</a>
+      <a href="ethics.html">Ethics</a>
+      <a href="future.html">Future</a>
+    </nav>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search topic...">
+    </div>
+
+  </div>
+
+</header>
+
+<!-- MAIN LAYOUT (SAME AS HISTORY PAGE) -->
+<div class="container">
+
+  <main>
+    <section class="card">
+
+  <h1 style="
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1.2;
+  background: linear-gradient(90deg, #0b74de, #6dd3ff, #0f172a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+">
+  Latest Technologies in Artificial Intelligence
+</h1>
+
+      <p class="lead">
+        Artificial Intelligence has rapidly evolved and is now transforming industries worldwide.
+      </p>
+
+<div class="ai-box">
+
+<div style="display:flex; align-items:flex-start; gap:20px; width:100%;">
+
+  <img src="LLM.jpg"
+       alt="LLM"
+       style="width:250px; height:300px; object-fit:cover; flex-shrink:0; display:block;">
+
+  <div style="flex:1;">
+
+    <h2 style="margin-top:0;">
+      Large Language Models
+    </h2>
+
+    <p style="line-height:1.6;">
+Large Language Models (LLMs) are advanced AI systems that are trained on vast amounts of text data to understand and generate human-like language. They can answer questions, write content, translate languages, and assist in conversations. Models like GPT and BERT are examples of LLMs that use deep learning techniques to process and produce natural language efficiently.
+    </p>
+
+  </div>
+
+</div>
+
+     <div style="display:flex; align-items:flex-start; gap:20px; width:100%;">
+
+  <div style="flex:1;">
+
+    <h2 style="margin-top:0;">
+      Computer Vision
+    </h2>
+
+    <p style="line-height:1.6;">
+Computer Vision is a field of Artificial Intelligence that enables machines to understand and interpret images and videos. It helps AI to detect objects, recognize faces, and analyze scenes, making it useful in applications like security, healthcare, and self-driving cars.
+    </p>
+
+  </div>
+
+  <img src="vision.jpg"
+       alt="Vision"
+       style="width:250px; height:300px; object-fit:cover; flex-shrink:0; display:block;">
+
+</div>
+
+     <div style="display:flex; align-items:flex-start; gap:20px; width:100%;">
+
+  <img src="rein.jpg"
+       alt="Reinforcement Learning"
+       style="width:250px; height:300px; object-fit:cover; flex-shrink:0; display:block;">
+
+  <div style="flex:1;">
+
+    <h2 style="margin-top:0;">
+      Reinforcement Learning
+    </h2>
+
+    <p style="line-height:1.6;">
+Reinforcement Learning is a type of Artificial Intelligence where an agent learns by interacting with an environment and receiving rewards or penalties. It improves its actions over time by trial and error to achieve the best possible outcome. This approach is widely used in robotics, gaming, and decision-making systems.
+    </p>
+
+  </div>
+
+</div>
+
+     <div style="display:flex; align-items:flex-start; gap:20px; width:100%;">
+
+  <div style="flex:1;">
+
+    <h2 style="margin-top:0;">
+      Recommendation Systems
+    </h2>
+
+    <p style="line-height:1.6;">
+      Recommendation Systems are AI-based systems that suggest relevant content, products, or services to users based on their preferences and behavior. They analyze user data to predict what a person might like, and are commonly used in platforms like YouTube, Netflix, and Amazon to improve user experience.
+.Used in Netflix, YouTube, Spotify for personalized content.
+    </p>
+
+  </div>
+
+  <img src="reco.jpg"
+       alt="Recommendations"
+       style="width:250px; height:300px; object-fit:cover; flex-shrink:0; display:block;">
+
+</div>
+      <div class="quick-tips">
+        <strong>Tip:</strong> AI is moving fast — LLMs and automation are the future.
+      </div>
+
+    </section>
+  </main>
+
+  <!-- SIDEBAR (SAME AS OTHER PAGES) -->
+  <aside>
+
+    <div class="card">
+      <h3>Subscribe</h3>
+      <p>Get latest AI articles in your inbox</p>
+
+      <form id="subscribe-form">
+        <input type="email" placeholder="Your email" required>
+        <div style="height:10px"></div>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>Advertisement</h3>
+      <div style="height:180px;display:flex;align-items:center;justify-content:center;background:#fbfdff;border-radius:8px;">
+        Place Ad Here
+      </div>
+    </div>
+
+  </aside>
+
+</div>
+
+<!-- FOOTER (SAME AS OTHER PAGES) -->
+<footer>
+
+  <div class="footer-links">
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms & Conditions</a>
+  </div>
+   <div>© <span id="year"></span> AI Journey — Built with ❤️</div>
+
+</footer>
+
+
+<!-- COOKIES (SAME AS OTHER PAGES) -->
+<div id="cookies-notice">
+  <span>We use cookies to improve your experience. <a href="privacy.html">Privacy Policy</a></span>
+  <button class="btn" id="accept-cookies">Accept</button>
+</div>
+
+<!-- SAME SCRIPT (NO NEW LOGIC) -->
+<script>
+document.getElementById("year").innerText = new Date().getFullYear();
+
+const searchBox = document.querySelector(".search-box input");
+
+searchBox.addEventListener("keypress", function(e){
+  if(e.key === "Enter"){
+    const val = this.value.toLowerCase().trim();
+
+    const map = {
+      home:"index.html",
+      history:"history.html",
+      journey:"journey.html",
+      latest:"latest.html",
+      applications:"applications.html",
+      ethics:"ethics.html",
+      future:"future.html",
+      privacy:"privacy.html",
+      about:"about.html",
+      contact:"contact.html"
+    };
+
+    if(map[val]) window.location.href = map[val];
+    else alert("No page found");
+  }
+});
+
+// cookies
+const cookies = document.getElementById("cookies-notice");
+const btn = document.getElementById("accept-cookies");
+
+if(localStorage.getItem("cookiesAccepted")==="true"){
+  cookies.style.display="none";
+}
+
+btn.addEventListener("click", ()=>{
+  localStorage.setItem("cookiesAccepted","true");
+  cookies.style.display="none";
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy Policy — AI Journey</title>
+
+<style>
+:root{
+  --accent:#0b74de;
+  --bg1:#0f172a;
+  --bg2:#1e3a8a;
+  --card:rgba(255,255,255,0.08);
+  --text:#e5e7eb;
+}
+
+*{box-sizing:border-box;}
+
+body{
+  margin:0;
+  font-family:Inter, Arial;
+  color:var(--text);
+  background:linear-gradient(135deg,var(--bg1),var(--bg2));
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 40px;
+  backdrop-filter: blur(10px);
+  background:rgba(0,0,0,0.3);
+  position:sticky;
+  top:0;
+}
+
+.logo{
+  width:45px;
+  height:45px;
+  border-radius:10px;
+  background:var(--accent);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-weight:bold;
+  color:white;
+}
+
+nav a{
+  color:white;
+  margin-left:15px;
+  text-decoration:none;
+  font-weight:500;
+}
+nav a:hover{
+  color:#60a5fa;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:50px 20px;
+}
+
+.hero h1{
+  font-size:40px;
+  background:linear-gradient(90deg,#60a5fa,#34d399);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  opacity:0.8;
+}
+
+/* CARD */
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:20px;
+}
+
+.card{
+  background:var(--card);
+  padding:25px;
+  border-radius:15px;
+  backdrop-filter: blur(10px);
+  border:1px solid rgba(255,255,255,0.1);
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+h2{
+  color:#93c5fd;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  margin-top:40px;
+  opacity:0.8;
+}
+
+/* COOKIE */
+#cookies-notice{
+  position:fixed;
+  bottom:10px;
+  left:10px;
+  right:10px;
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(10px);
+  padding:15px;
+  border-radius:12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.btn{
+  background:var(--accent);
+  color:white;
+  border:none;
+  padding:10px 15px;
+  border-radius:8px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div class="logo">AI</div>
+    <b>AI Journey</b>
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+      <a href="history.html">History</a>
+      <a href="journey.html">Journey</a>
+      <a href="latest.html">Latest Tech</a>
+      <a href="applications.html">Applications</a>
+      <a href="ethics.html">Ethics</a>
+      <a href="future.html">Future</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Privacy Policy</h1>
+  <p>We respect your data & privacy — transparency is our priority.</p>
+</div>
+
+<div class="container">
+  <div class="card">
+
+    <h2>1. Information We Collect</h2>
+    <p>We collect only basic data like email or feedback submissions.</p>
+
+    <h2>2. How We Use It</h2>
+    <p>To improve website experience and respond to users.</p>
+
+    <h2>3. Cookies</h2>
+    <p>Cookies are used only for better performance.</p>
+
+    <h2>4. Security</h2>
+    <p>We try to keep your data safe but no system is 100% secure.</p>
+
+    <h2>5. Contact</h2>
+    <p>Contact us via contact page for any questions.</p>
+
+  </div>
+</div>
+
+<footer>
+  <div>
+      © <span id="year"></span>
+      AI Journey — Built with ❤️
+    </div>
+
+</footer>
+
+<div id="cookies-notice">
+  <span>We use cookies for better experience.</span>
+  <button class="btn" id="accept-cookies">Accept</button>
+</div>
+
+<script>
+const box=document.getElementById("cookies-notice");
+const btn=document.getElementById("accept-cookies");
+
+if(localStorage.getItem("cookiesAccepted")==="true"){
+  box.style.display="none";
+}
+
+btn.onclick=()=>{
+  localStorage.setItem("cookiesAccepted","true");
+  box.style.display="none";
+}
+</script>
+
+</body>
+</html>

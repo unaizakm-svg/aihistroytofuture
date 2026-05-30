@@ -1,0 +1,2 @@
+/ads.txt /ads.txt 200
+/future.html  /thankyou.html  200

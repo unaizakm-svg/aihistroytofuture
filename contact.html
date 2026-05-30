@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KVF759RV16"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KVF759RV16');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact Us — AI Journey</title>
+
+  <style>
+
+:root{
+  --accent:#0b74de;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --text:#0f172a;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:Inter, Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  background:#071a2f;
+  color:white;
+  flex-wrap:wrap;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo{
+  width:60px;
+  height:60px;
+  border-radius:12px;
+  background:linear-gradient(135deg,#0b74de,#6dd3ff);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-size:24px;
+  font-weight:700;
+}
+
+.brand-text h1{
+  margin:0;
+  font-size:24px;
+  color:white;
+}
+
+.brand-text p{
+  margin:0;
+  font-size:13px;
+  color:#dbeafe;
+}
+
+nav{
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#6dd3ff;
+}
+
+/* MAIN */
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:50px 20px;
+}
+
+.contact-box{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+  display:flex;
+  flex-wrap:wrap;
+}
+
+/* LEFT SIDE */
+.left{
+  flex:1;
+  min-width:300px;
+  background:linear-gradient(135deg,#0b74de,#4da8ff);
+  color:white;
+  padding:50px 35px;
+}
+
+.left h2{
+  margin-top:0;
+  font-size:36px;
+}
+
+.left p{
+  line-height:1.8;
+  color:#eef6ff;
+}
+
+/* RIGHT SIDE */
+.right{
+  flex:1;
+  min-width:300px;
+  padding:50px 35px;
+}
+
+.right h2{
+  margin-top:0;
+  color:#0b74de;
+}
+
+form input,
+form textarea{
+  width:100%;
+  padding:14px;
+  margin-top:8px;
+  margin-bottom:18px;
+
+  border:1px solid #dbe3ec;
+  border-radius:10px;
+
+  font-size:15px;
+}
+
+button{
+  background:#0b74de;
+  color:white;
+  border:none;
+
+  padding:14px 24px;
+  border-radius:10px;
+
+  cursor:pointer;
+  font-size:16px;
+  font-weight:600;
+
+  transition:0.3s;
+}
+
+button:hover{
+  transform:translateY(-2px);
+  opacity:0.95;
+}
+
+/* FOOTER */
+footer{
+  background:#071a2f;
+  color:white;
+  text-align:center;
+  padding:30px 15px;
+  margin-top:50px;
+}
+
+.footer-links{
+  margin-top:15px;
+}
+
+.footer-links a{
+   color:#0b74de;
+  margin:0 10px;
+  text-decoration:none;
+  font-size:14px;
+}
+
+.footer-links a:hover{
+  color:#6dd3ff;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+
+  header{
+    flex-direction:column;
+    gap:20px;
+    align-items:flex-start;
+  }
+
+  .contact-box{
+    flex-direction:column;
+  }
+
+}
+
+  </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+  <div class="brand">
+
+    <div class="logo">AI</div>
+
+    <div class="brand-text">
+      <h1>AI Journey</h1>
+      <p>Journey • Latest Tech • Future Resources</p>
+    </div>
+
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="history.html">History</a>
+    <a href="journey.html">Journey</a>
+    <a href="latest.html">Latest Tech</a>
+    <a href="applications.html">Applications</a>
+    <a href="ethics.html">Ethics</a>
+    <a href="future.html">Future</a>
+    
+  </nav>
+
+</header>
+
+<!-- MAIN -->
+<div class="container">
+
+  <div class="contact-box">
+
+    <!-- LEFT -->
+    <div class="left">
+
+      <h2>Contact Us</h2>
+
+      <p>
+        Have questions, ideas, or suggestions about AI Journey?
+        We’d love to hear from you.
+      </p>
+
+      <p>
+        Whether it’s feedback, collaboration, or general inquiries,
+        feel free to contact us anytime.
+      </p>
+
+      <p>
+        📧 support@aijourney.com
+      </p>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+      <h2>Send Message</h2>
+
+<form id="contact-form">
+
+  <p id="success-message"
+     style="display:none; color:green; margin-top:10px; font-weight:600;">
+     ✅ Thank you! Your message has been sent successfully.
+  </p>
+
+  <input type="text" placeholder="Your Name" required>
+
+  <input type="email" placeholder="Your Email" required>
+
+  <textarea rows="6" placeholder="Your Message" required></textarea>
+
+  <button type="submit">Send Message</button>
+
+</form>
+
+<!-- FOOTER -->
+<footer>
+
+  <div class="footer-links">
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms & Conditions</a>
+  </div>
+
+   <div>
+    © <span id="year"></span> AI Journey — Built with ❤️
+  </div>
+
+</footer>
+
+<script>
+
+const form = document.getElementById("contact-form");
+
+form.addEventListener("submit", function(e){
+
+  e.preventDefault();
+
+  const msg = document.getElementById("success-message");
+
+  msg.style.display = "block";
+
+  form.reset();
+
+  // 5 seconds baad message hide
+  setTimeout(() => {
+    msg.style.display = "none";
+  }, 4000);
+
+});
+
+</script>
+
+</body>
+</html>
